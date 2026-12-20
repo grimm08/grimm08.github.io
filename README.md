@@ -27,7 +27,7 @@ Put the three files in one folder and open `index.html` in a browser. To use it 
 | حساب الأيام | Good / neutral / bad day from a weekday, a name and the mother's name |
 | أيام ملفتة للنظر | Hijri day and weekday of a Gregorian date, with the day's rating |
 
-Dates can be typed as `DD.MM.YYYY` or `DDMMYYYY`, with Latin, Arabic-Indic or Persian digits.
+Dates are typed as digits and the dots are added automatically, for example `8121977` becomes `8.12.1977`. Day and month do not need two digits: after a day starting with 4–9 or a month starting with 2–9 the dot comes at once, and otherwise type any separator (`.`, `/`, space) to end a one-digit part, as in `1.5.2000`. Latin, Arabic-Indic and Persian digits all work.
 
 ## How it calculates
 
