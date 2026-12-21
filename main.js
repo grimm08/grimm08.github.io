@@ -84,8 +84,8 @@ const PARTNERSHIP_TEXT = {
 
 // Used for the name horoscope: value % 12 is the index
 const SIGNS = [
-  "الحمل", "الثور", "الجوزاء", "السرطان", "الأسد", "العذراء",
-  "الميزان", "العقرب", "القوس", "جدي", "دلو", "حوت",
+   "الثور", "الجوزاء", "السرطان", "الأسد", "العذراء",
+  "الميزان", "العقرب", "القوس", "جدي", "دلو", "حوت", "الحمل"
 ];
 
 // Western zodiac: [month, day it starts, sign]. Before 20 January is جدي.
