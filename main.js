@@ -84,8 +84,8 @@ const PARTNERSHIP_TEXT = {
 
 // Used for the name horoscope: value % 12 is the index
 const SIGNS = [
-   "الثور", "الجوزاء", "السرطان", "الأسد", "العذراء",
-  "الميزان", "العقرب", "القوس", "جدي", "دلو", "حوت", "الحمل"
+  "الحمل", "الثور", "الجوزاء", "السرطان", "الأسد", "العذراء",
+  "الميزان", "العقرب", "القوس", "جدي", "دلو", "حوت",
 ];
 
 // Western zodiac: [month, day it starts, sign]. Before 20 January is جدي.
@@ -294,7 +294,8 @@ const TOOLS = [
     run(v) {
       requireName(v.name);
       requireName(v.mother, "اسم الأم");
-      const sign = SIGNS[(nameValue(v.name) + nameValue(v.mother)) % 12];
+      const total = nameValue(v.name) + nameValue(v.mother);
+      const sign = SIGNS[(total % 12 || 12) - 1];
       return resultBox("ok", `البرج: <b>${sign}</b>`);
     },
   },
