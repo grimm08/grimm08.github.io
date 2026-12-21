@@ -35,7 +35,7 @@ Dates are typed as digits and the dots are added automatically, for example `812
 
 **Partnership.** `(sum of all name values + 7) mod 9`, where 0 counts as 9. The result 1–9 is shown with its saying.
 
-**Name horoscope.** `(value of name + value of mother's name) mod 12`, used as an index into الحمل, الثور, الجوزاء … حوت.
+**Name horoscope.** `(value of name + value of mother's name) mod 12` gives the sign number: 1 is الحمل, 2 الثور, 3 الجوزاء … 12 حوت, and a remainder of 0 counts as 12. For example عاتكه (496) + نيره (265) = 761, remainder 5, which is الأسد.
 
 **Birth horoscope.** The standard Western date ranges (الحمل starts 21 March, and so on).
 

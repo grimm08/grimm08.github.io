@@ -82,9 +82,9 @@ const PARTNERSHIP_TEXT = {
   9: "فهو بيت الرحيل والنزاع والفرار",
 };
 
-// Used for the name horoscope: value % 12 is the index
-const SIGNS= [
-    "الحمل", "الثور", "الجوزاء", "السرطان", "الأسد", "العذراء",
+// Used for the name horoscope: remainder 1 is the first sign, remainder 0 counts as 12
+const SIGNS = [
+  "الحمل", "الثور", "الجوزاء", "السرطان", "الأسد", "العذراء",
   "الميزان", "العقرب", "القوس", "جدي", "دلو", "حوت",
 ];
 
@@ -268,7 +268,7 @@ function readGregorianDate(text) {
 // ---------- 5. Tools (one object per menu item) ----------
 // badge: abjad letter shown in the menu | fields: input fields | run: returns HTML
 
-const dateField = (key, label) => ({ key, label, type: "date", placeholder: "مثال: 22.12.2020" });
+const dateField = (key, label) => ({ key, label, type: "date", placeholder: "مثال: 8.12.1977" });
 const nameField = (key, label) => ({ key, label });
 const calendarOptions = Object.keys(CALENDAR_NAME).map((k) => [k, CALENDAR_NAME[k]]);
 
@@ -295,7 +295,7 @@ const TOOLS = [
       requireName(v.name);
       requireName(v.mother, "اسم الأم");
       const total = nameValue(v.name) + nameValue(v.mother);
-      const sign = SIGNS[(total % 12 || 12) - 1];
+      const sign = SIGNS[(total % 12 || 12) - 1];   // remainder 1 = الحمل ... 12 (or 0) = حوت
       return resultBox("ok", `البرج: <b>${sign}</b>`);
     },
   },
